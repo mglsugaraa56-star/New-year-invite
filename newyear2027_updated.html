@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гэр бүлийн шинэ жил 2027 🎄</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; justify-content: center;
+  align-items: center; padding: 20px; font-family: Georgia, serif;
+  background: linear-gradient(135deg, #35000b, #850d20, #42000c);
+  color: #fff0dc; text-align: center; overflow: hidden;
+}
+.card {
+  max-width: 430px; width: 100%; padding: 35px 24px;
+  border: 2px solid #d9b66a; border-radius: 22px;
+  background: linear-gradient(145deg, #680b1b, #3b000d);
+  box-shadow: 0 0 40px #e8b95b44; position: relative; z-index: 2;
+}
+h1 { color: #f2d28b; font-size: 32px; }
+h2 { color: #ffe1b4; }
+.decoration { font-size: 35px; margin-bottom: 15px; }
+.message { font-size: 17px; line-height: 1.9; }
+.details {
+  margin: 25px 0; padding: 18px 8px;
+  border-top: 1px solid #d9b66a; border-bottom: 1px solid #d9b66a;
+  line-height: 2.2;
+}
+button {
+  background: linear-gradient(135deg, #f5d58a, #c99b43);
+  color: #650819; border: none; padding: 16px 25px;
+  border-radius: 35px; font-size: 16px; font-weight: bold;
+  cursor: pointer; box-shadow: 0 4px 15px #0005;
+}
+button:hover { transform: scale(1.06); }
+#success { display: none; font-size: 18px; line-height: 1.9; }
+.ready {
+  margin: 22px 0; padding: 18px 12px; border-radius: 14px;
+  border: 1px solid #d9b66a; background: #ffffff12;
+}
+.ready strong { color: #f5d58a; font-size: 25px; }
+.snow {
+  position: fixed; top: -20px; color: white;
+  animation: fall linear infinite; z-index: 1; pointer-events: none;
+}
+@keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="decoration">🎄 ✨ 🥂 ✨ 🎄</div>
+  <div id="invitation">
+    <h1>🎉 2027 ОНЫ ШИНЭ ЖИЛ 🎉</h1>
+    <h2>Хайрт гэр бүлийнхэндээ ❤️</h2>
+    <p class="message">
+      Улиран одож буй оноо үдэж,<br>
+      угтан ирж буй шинэ оноо<br>
+      хамтдаа баяр хөөртэй угтацгаая!
+      <br><br>
+      Инээд хөөр, аз жаргал,<br>
+      дурсамж дүүрэн нэгэн өдрийг<br>
+      гэр бүлээрээ хамтдаа өнгөрүүлэхийг урьж байна.
+    </p>
+    <div class="details">
+      📅 2027 оны 1-р сарын 1<br>
+      📍 Sugaraa-гийн гэрт<br>
+      ❤️ Гэр бүлийн шинэ жилийн цугларалт
+    </div>
+    <p>Та хүрэлцэн ирэх үү? 🥰</p>
+    <button onclick="accept()">ТИЙМ, ОЧНО ОО! ❤️</button>
+  </div>
+  <div id="success">
+    <h1>ЯМАР ГОЁ ВЭ! 🥳</h1>
+    <p>Таныг хүрэлцэн ирэхийг тэсэн ядан хүлээж байна!</p>
+    <div class="ready">
+      ⏰ <strong>13:00 цагт</strong><br>
+      Бүгдээрээ цагтаа бэлэн байгаарай! ❤️
+    </div>
+    <p>Шинэ оноо хамтдаа дурсамж дүүрэн угтацгаая!</p>
+    <div style="font-size:45px">🎊 🥂 🎄 🎁</div>
+  </div>
+</div>
+<script>
+function accept() {
+  document.getElementById("invitation").style.display = "none";
+  document.getElementById("success").style.display = "block";
+}
+for (let i = 0; i < 35; i++) {
+  let snow = document.createElement("div");
+  snow.className = "snow";
+  snow.innerHTML = "❄";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.animationDuration = (5 + Math.random() * 8) + "s";
+  snow.style.animationDelay = Math.random() * 8 + "s";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  document.body.appendChild(snow);
+}
+</script>
+</body>
+</html>
