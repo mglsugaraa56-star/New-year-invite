@@ -5,11 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Гэр бүлийн шинэ жил 2027 🎄</title>
-
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   min-height: 100%;
@@ -48,32 +45,10 @@ body {
   flex-shrink: 0;
 }
 
-h1 {
-  color: #f2d28b;
-  font-size: 32px;
-}
-
-h2 {
-  color: #ffe1b4;
-}
-
-.decoration {
-  font-size: 35px;
-  margin-bottom: 15px;
-}
-
-.message {
-  font-size: 17px;
-  line-height: 1.9;
-}
-
-.details {
-  margin: 25px 0;
-  padding: 18px 8px;
-  border-top: 1px solid #d9b66a;
-  border-bottom: 1px solid #d9b66a;
-  line-height: 2.2;
-}
+h1 { color: #f2d28b; font-size: 32px; }
+h2 { color: #ffe1b4; }
+.decoration { font-size: 35px; margin-bottom: 15px; }
+.message { font-size: 17px; line-height: 1.9; }
 
 button {
   background: linear-gradient(135deg, #f5d58a, #c99b43);
@@ -87,9 +62,7 @@ button {
   box-shadow: 0 4px 15px #0005;
 }
 
-button:hover {
-  transform: scale(1.06);
-}
+button:hover { transform: scale(1.06); }
 
 #success {
   display: none;
@@ -103,6 +76,7 @@ button:hover {
   border-radius: 14px;
   border: 1px solid #d9b66a;
   background: #ffffff12;
+  line-height: 2.1;
 }
 
 .ready strong {
@@ -120,16 +94,14 @@ button:hover {
 }
 
 @keyframes fall {
-  to {
-    transform: translateY(110vh) rotate(360deg);
-  }
+  to { transform: translateY(110vh) rotate(360deg); }
 }
 </style>
 </head>
 
 <body>
-
 <div class="card">
+
   <div class="decoration">🎄 ✨ 🥂 ✨ 🎄</div>
 
   <div id="invitation">
@@ -146,28 +118,38 @@ button:hover {
       гэр бүлээрээ хамтдаа өнгөрүүлэхийг урьж байна.
     </p>
 
-    <div class="details">
-      📅 2027 оны 1-р сарын 1<br>
-      📍 Sugaraa-гийн гэрт<br>
-      ❤️ Гэр бүлийн шинэ жилийн цугларалт
-    </div>
-
     <p>Та хүрэлцэн ирэх үү? 🥰</p>
-    <button onclick="accept()">ТИЙМ, ОЧНО ОО! ❤️</button>
+
+    <button onclick="accept()">
+      ТИЙМ, ОЧНО ОО! ❤️
+    </button>
   </div>
 
   <div id="success">
     <h1>ЯМАР ГОЁ ВЭ! 🥳</h1>
-    <p>Таныг хүрэлцэн ирэхийг тэсэн ядан хүлээж байна!</p>
+
+    <p>
+      Таныг хүрэлцэн ирэхийг<br>
+      тэсэн ядан хүлээж байна!
+    </p>
 
     <div class="ready">
+      📅 2027 оны 1-р сарын 1<br>
+      📍 Sugaraa-гийн гэрт<br>
       ⏰ <strong>13:00 цагт</strong><br>
-      Бүгдээрээ цагтаа бэлэн байгаарай! ❤️
+      ❤️ Гэр бүлийн шинэ жилийн цугларалт
     </div>
 
-    <p>Шинэ оноо хамтдаа дурсамж дүүрэн угтацгаая!</p>
+    <p>
+      Бүгдээрээ цагтаа бэлэн байгаарай! ❤️
+      <br><br>
+      Шинэ оноо хамтдаа<br>
+      дурсамж дүүрэн угтацгаая!
+    </p>
+
     <div style="font-size:45px">🎊 🥂 🎄 🎁</div>
   </div>
+
 </div>
 
 <script>
@@ -188,6 +170,5 @@ for (let i = 0; i < 35; i++) {
   document.body.appendChild(snow);
 }
 </script>
-
 </body>
 </html>
